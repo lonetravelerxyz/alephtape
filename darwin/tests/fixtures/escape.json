@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "map": "junction-v1",
+  "circuit": "ghost-axis-v1",
+  "actions": [
+    { "type": "move", "direction": "right" },
+    { "type": "move", "direction": "right" },
+    { "type": "move", "direction": "right" },
+    { "type": "rewind", "to_tick": 2 },
+    { "type": "move", "direction": "up" },
+    { "type": "move", "direction": "up" },
+    { "type": "move", "direction": "left" },
+    { "type": "move", "direction": "left" },
+    { "type": "move", "direction": "down" }
+  ]
+}

@@ -1,6 +1,6 @@
 # contracts
 
-Foundry. The sources of every contract deployed on X Layer mainnet (addresses in the root README).
+Foundry. The sources of every contract deployed on X Layer mainnet ([deployment addresses](../docs/genesis.md#deployment-x-layer-mainnet-chain-196)).
 
 | Contract | Role |
 |---|---|
@@ -14,7 +14,7 @@ Foundry. The sources of every contract deployed on X Layer mainnet (addresses in
 
 ```bash
 git submodule update --init      # forge-std
-forge test                       # registry, every game, real Groth16 proofs (test/fixtures)
+forge test                       # use Foundry v1.7.1 for the reference gas regressions
 ```
 
 The game tests replay runs from `circuits/*/vectors.json` and `circuits/flappy/runs.json`, produced by the same

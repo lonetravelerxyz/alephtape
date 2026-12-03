@@ -15,3 +15,8 @@ zk/bin/
 zk/ptau/
 zk/node_modules/
 zk/build/
+
+# Darwin Rust build output
+/darwin/target/
+/darwin/zkvm/target/
+/darwin/zkvm/guest/target/
