@@ -7,6 +7,8 @@
   </picture>
 </p>
 
+<h1 align="center">AlephTape</h1>
+
 <h3 align="center">AlephTape 是 TapeOut 的 ZK 协处理器，赋能可验证的链上电路进化。</h3>
 
 <p align="center">

@@ -7,6 +7,8 @@
   </picture>
 </p>
 
+<h1 align="center">AlephTape</h1>
+
 <h3 align="center">AlephTape is TapeOut’s ZK coprocessor, enabling verifiable on-chain circuit evolution.</h3>
 
 <p align="center">
