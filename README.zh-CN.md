@@ -1,13 +1,21 @@
-[English](README.md) | **简体中文**
+<p align="center"><a href="README.md">English</a> | <b>简体中文</b></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-paper.svg">
-  <img alt="AlephTape" src="assets/logo-ink.svg" height="72">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-paper.svg">
+    <img alt="AlephTape" src="assets/logo-ink.svg" height="72">
+  </picture>
+</p>
 
-# AlephTape
+<h3 align="center">AlephTape 是 TapeOut 的 ZK 协处理器，赋能可验证的链上电路进化。</h3>
 
-AlephTape 在 X Layer 上验证 TapeOut 电路。**Genesis** 证明电路在给定输入下的输出。**Darwin** 用 Proof of Evolution 按同一套规则比较候选电路和现行电路，在链上验证升级。
+<p align="center">
+  <img alt="X Layer mainnet" src="https://img.shields.io/badge/X%20Layer-mainnet-0b6e4f">
+  <img alt="TapeOut processor" src="https://img.shields.io/badge/TapeOut-processor%20%23287-0b6e4f">
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-555555">
+</p>
+
+<p align="center"><b><a href="https://alephtape.xyz/?lang=zh">官网</a> | <a href="https://alephtape.xyz/tapeman/?lang=zh">试玩 Tapeman</a> | <a href="https://alephtape.xyz/more/tools/?lang=zh">开发者工具</a></b></p>
 
 ## 上手体验
 

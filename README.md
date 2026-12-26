@@ -1,13 +1,21 @@
-**English** | [简体中文](README.zh-CN.md)
+<p align="center"><b>English</b> | <a href="README.zh-CN.md">简体中文</a></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-paper.svg">
-  <img alt="AlephTape" src="assets/logo-ink.svg" height="72">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-paper.svg">
+    <img alt="AlephTape" src="assets/logo-ink.svg" height="72">
+  </picture>
+</p>
 
-# AlephTape
+<h3 align="center">AlephTape is TapeOut’s ZK coprocessor, enabling verifiable on-chain circuit evolution.</h3>
 
-AlephTape brings verifiable TapeOut circuits to X Layer. **Genesis** proves what a circuit outputs for a given input. **Darwin** uses Proof of Evolution to compare a candidate circuit with the active circuit under the same evaluation rules and verify an upgrade on chain.
+<p align="center">
+  <img alt="X Layer mainnet" src="https://img.shields.io/badge/X%20Layer-mainnet-0b6e4f">
+  <img alt="TapeOut processor" src="https://img.shields.io/badge/TapeOut-processor%20%23287-0b6e4f">
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-555555">
+</p>
+
+<p align="center"><b><a href="https://alephtape.xyz/?lang=en">Website</a> | <a href="https://alephtape.xyz/tapeman/?lang=en">Play Tapeman</a> | <a href="https://alephtape.xyz/more/tools/?lang=en">Developer tools</a></b></p>
 
 ## Explore AlephTape
 
