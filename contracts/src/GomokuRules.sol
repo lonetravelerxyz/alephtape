@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 pragma solidity ^0.8.24;
 
 /// @title GomokuRules — the 9×9 gomoku rule and selection code shared by AlephGomoku and AlephGomokuArena

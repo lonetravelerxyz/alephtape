@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 pragma solidity ^0.8.24;
 
 /// TESTNET ONLY. TapeOut is not deployed on X Layer testnet (chain 1952), so the testnet end-to-end run

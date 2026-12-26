@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 pragma solidity ^0.8.24;
 
 /// TapeOut processor (= circuits contract) on X Layer. ABI verified on-chain 2026-10-03.

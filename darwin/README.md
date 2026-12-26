@@ -72,4 +72,4 @@ The Node tests cover candidate and delivery packaging. The local RISC Zero walkt
 
 ## License
 
-AlephTape’s Darwin developer tools are available under the [MIT License](../LICENSE). The CLI release includes [third-party license notices](https://github.com/lonetravelerxyz/alephtape/releases/download/v0.1.0/THIRD_PARTY_NOTICES.txt).
+AlephTape’s Darwin developer tools are available under the [MITNC-1.0](../LICENSE). The v0.1.0 CLI retains its original MIT license and includes [third-party license notices](https://github.com/lonetravelerxyz/alephtape/releases/download/v0.1.0/THIRD_PARTY_NOTICES.txt).

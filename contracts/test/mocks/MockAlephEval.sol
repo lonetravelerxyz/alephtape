@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 pragma solidity ^0.8.24;
 
 /// Controllable stand-in for AlephRegistry's getResult / verifyEval (AlephGomoku tests G1–G6).

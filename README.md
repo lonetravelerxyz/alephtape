@@ -12,7 +12,7 @@
 <p align="center">
   <img alt="X Layer mainnet" src="https://img.shields.io/badge/X%20Layer-mainnet-0b6e4f">
   <img alt="TapeOut processor" src="https://img.shields.io/badge/TapeOut-processor%20%23287-0b6e4f">
-  <img alt="license" src="https://img.shields.io/badge/license-MIT-555555">
+  <img alt="license" src="https://img.shields.io/badge/license-MITNC--1.0-555555">
 </p>
 
 <p align="center"><b><a href="https://alephtape.xyz/?lang=en">Website</a> | <a href="https://alephtape.xyz/tapeman/?lang=en">Play Tapeman</a> | <a href="https://alephtape.xyz/more/tools/?lang=en">Developer tools</a></b></p>
@@ -37,4 +37,8 @@
 
 [Genesis benchmark, applications, and X Layer mainnet deployment](docs/genesis.md) records the original results and their measurement conditions. See [Genesis contracts](contracts/README.md) for the Foundry tests and [zkgen and ceremonies](zk/README.md) for verifier generation.
 
-AlephTape’s Genesis code, Darwin developer tools and Agent Skills are available under the [MIT License](LICENSE). Third-party components retain their original terms. See the [Darwin third-party notices](https://github.com/lonetravelerxyz/alephtape/releases/download/v0.1.0/THIRD_PARTY_NOTICES.txt).
+## License
+
+AlephTape’s own code, documentation and Agent Skills are available under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE). Commercial use is permitted, subject to the license terms. Anthropic and the other parties defined in Section 2 receive no license. Redistributors must preserve the exclusion.
+
+Earlier [MIT grants](https://github.com/lonetravelerxyz/alephtape/blob/b7f656b20dac3dbcf0a7bf4afcaf690ba608f5d9/LICENSE), including those for v0.1.0, remain in effect. Third-party components retain their own terms. See the [v0.1.0 CLI third-party notices](https://github.com/lonetravelerxyz/alephtape/releases/download/v0.1.0/THIRD_PARTY_NOTICES.txt).
